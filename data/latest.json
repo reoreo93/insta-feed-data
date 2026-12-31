@@ -1,8 +1,8 @@
 {
-  "collected_at": "2026-12-30T06:42+09:00",
+  "collected_at": "2027-01-01T06:41+09:00",
   "status": "ok",
   "status_detail": "",
-  "new_count": 14,
+  "new_count": 5,
   "accounts": [
     {
       "name": "Ke08",
@@ -17,13 +17,23 @@
       "unverified": false,
       "posts": [
         {
+          "shortcode": "DhnnSznBrMh",
+          "url": "https://www.instagram.com/reel/DhnnSznBrMh/",
+          "taken_at": "2027-01-01T01:05:18+09:00",
+          "type": "video",
+          "pinned": false,
+          "caption": "HAPPY NEW YEAR!\n2027년 첫 곡은 솔루션스의 ‘Sounds of the Universe’ \n\n솔루션스의 음악과 함께\n우주의 기운이 가득한 한 해가 되길 바랍니다. 🌠\n\n#솔루션스 #THESOLUTIONS",
+          "new": true,
+          "keywords": []
+        },
+        {
           "shortcode": "Dhh66ETo7qW",
           "url": "https://www.instagram.com/p/Dhh66ETo7qW/",
           "taken_at": "2026-12-29T20:00:02+09:00",
           "type": "carousel",
           "pinned": false,
           "caption": "알파벳이 안 보이시나요...?\nCDF2026-2027 MPMG MUSIC 부스로 오세요! \n엠피엠지뮤직 아티스트의 음악을 처방해드립니다.🎵\n\n새해 맞이 간단한 검사에 참여하고, \n다양한 선물 받아가세요 💝\n\n💊 운영 시간\nMD 판매 : 14시-23시\n컨파인드 화이트 사인회 : 16시-17시\n이벤트 참여 : 17시 30분-22시\n임쥬의 특별검진 : 18시-19시 \n\n💊 위치 : HALL 7B 아티스트 부스\n\n*준비된 상품 소진 시, 조기 마감될 수 있습니다.\n*컨파인드 화이트 사인회 신청은 7B홀 내 아티스트 부스 존 앞에 배치된 QR코드를 통해 13:20부터 선착순으로 진행됩니다.\n*MD 구매 시, 카드 결제만 가능합니다. \n\n#MPMGMUSIC #COUNTDOWNFANTASY #카운트다운판타지20262027",
-          "new": true,
+          "new": false,
           "keywords": [
             "판매"
           ]
@@ -35,7 +45,7 @@
           "type": "video",
           "pinned": false,
           "caption": "임지우 노래 중에 네 취향 하나쯤은 있을걸? 🎧\n\n☃️ 연말 분위기에 빠져들고 싶은 사람\n임지우(imzoo) – Love Actually\n\n🌃 새벽 감성에 취하고 싶은 사람\n임지우(imzoo) – 위로\n\n🥀 뜻대로 되지 않는 짝사랑에 힘든 사람\n임지우(imzoo) – Out of My Hands\n\n다양한 감성을 담은 임지우의 노래, 함께 들으실 분~? 🙋\n\n-\nimzoo Solo Concert <You’re Invited>\n\n일시: 2027년 1월 3일 일요일 오후 6시\n장소: KT&G 상상마당 홍대 라이브홀\n예매처: NOL\n가격 : 66,000원 (전석 지정좌석)\n\n#임지우 #imzoo\n#YoureInvited",
-          "new": true,
+          "new": false,
           "keywords": [
             "예매",
             "concert"
@@ -48,7 +58,7 @@
           "type": "carousel",
           "pinned": false,
           "caption": "2026 MPMG MUSIC 어워즈 개최 🏆\n\n올 한 해도 다채로운 활동으로 각자의 매력을 보여준\nMPMG MUSIC 아티스트들에게 특별한 상을 전합니다.\n\n엠피엠지뮤직 아티스트에게 수여하고 싶은 또 다른 상이 있다면 댓글로 남겨주세요! 💬\n\n#MPMGMUSIC",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -77,18 +87,6 @@
           "caption": "크리스마스를 맞이해 다양한 질문과 답변들을 준비해 봤습니다.🎄\n\n화면을 넘겨 아티스트들의 솔직하고 재미있는 이야기를 만나보세요! \n\nMerry Christmas!🎄🎁 🎅\n\n#THORNAPPLE #TOUCHED #THESOLUTIONS #imzoo",
           "new": false,
           "keywords": []
-        },
-        {
-          "shortcode": "DhUPgSQFE2V",
-          "url": "https://www.instagram.com/p/DhUPgSQFE2V/",
-          "taken_at": "2026-12-24T12:30:01+09:00",
-          "type": "carousel",
-          "pinned": false,
-          "caption": "2027년 첫 콘서트\n어디 가야 할지 고민된다면?\n\n1월부터 엠피엠지뮤직 아티스트 콘서트에 가야 하는 게 맞음.\n아무튼 그럼👀🤝\n\n첫 주부터 마지막 주까지 \n엠피엠지뮤직 아티스트들과 즐길 준비 되셨나요?\n\n#imzoo #THORNAPPLE #SORAN #THESOLUTIONS #TOUCHED",
-          "new": false,
-          "keywords": [
-            "콘서트"
-          ]
         }
       ],
       "error": null
@@ -148,7 +146,7 @@
           "type": "video",
           "pinned": false,
           "caption": "Seoul Staion🚅 Live !!!! Busan rock festival \n\nFull ver. Link in bio",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -158,7 +156,7 @@
           "type": "video",
           "pinned": false,
           "caption": "LIVE ㅣ 하나에게 💌 2026 Busan international rock festival. \n\nFull ver. Link in bio",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -168,7 +166,7 @@
           "type": "carousel",
           "pinned": false,
           "caption": "자랑 맞아요",
-          "new": true,
+          "new": false,
           "keywords": []
         }
       ],
@@ -180,13 +178,35 @@
       "unverified": false,
       "posts": [
         {
+          "shortcode": "DhmUwenvEPH",
+          "url": "https://www.instagram.com/p/DhmUwenvEPH/",
+          "taken_at": "2026-12-31T13:36:14+09:00",
+          "type": "photo",
+          "pinned": false,
+          "caption": "예전에는 이런 제안이나 연락이 자주 왔는데 한동안 뜸했던 것 같네요. 모두들 주력 품목이 잘되는 2027년, 공급(실현) 가능한 희망사항들이 원스톱으로 이뤄지는 2027년이 되면 좋겠습니다. \n\nAndre 3000이 록큰롤 명예의 전당 헌액식에서 “Great things start in little rooms”라는 소감을 남기며 잠시 울먹인 적이 있는데, 몇 십분 전 같은 자리에 서서 소감을 남긴 잭 화이트의 “스마트폰 화면을 잠시 내려놓고 작은 방에 들어가 무언가에 집중해보라”(젊은 창작자들에게 건넨 조언)에 화답하는 얘기였습니다. \n\n2026년에도 작은 곳에서 만들어진 훌륭한 음악이 많았고, 그 중에는 동교동의 작은 매장에서 사랑 받았던 음악도 있었습니다. 저희가 들었거나 발견한 2026년의 “great things” 들을 결산하는 시간을 곧 가질 예정인데, 특히 이 계정에서는 많이 알려지고 사랑받은 음악보다는 아마도 많은 분들이 미처 발견하지 못했을 가능성이 높은 음악들을 주로 다룰 예정입니다. \n\n새해 복 많이 받으세요. 창작자 분들은 영감을 많이 얻는, 감상자 분들은 감동하는 순간이 많은 2027년이 되었으면 합니다. 그리고 “little rooms",
+          "new": true,
+          "keywords": []
+        },
+        {
+          "shortcode": "DhmPFzzvIc9",
+          "url": "https://www.instagram.com/reel/DhmPFzzvIc9/",
+          "taken_at": "2026-12-31T12:14:47+09:00",
+          "type": "video",
+          "pinned": false,
+          "caption": "🔔 Diggin’ Gimbab Records - 羊文学\n\n올해 마지막으로 김밥레코즈를 찾아 온 손님! 도쿄 출신의 밴드 히츠지분가쿠(=양문학) 입니다.두 멤버가 1970년대부터 2010년대까지의 여러 앨범들을 골라 이야기했습니다. 영상은 프로필 링크에서 확인하세요 🐑 \n\n#羊文学 #hitsujibungaku #히츠지분가쿠 #양문학",
+          "new": true,
+          "keywords": [
+            "앨범"
+          ]
+        },
+        {
           "shortcode": "DhhtZKWPIfX",
           "url": "https://www.instagram.com/reel/DhhtZKWPIfX/",
           "taken_at": "2026-12-29T18:04:41+09:00",
           "type": "video",
           "pinned": false,
           "caption": "제 1회 “TRACK ID? (부제: 음잘알 토너먼트)” 행사 현장 ! 🎶",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -196,7 +216,7 @@
           "type": "photo",
           "pinned": false,
           "caption": "[Pre-order] 딘 (DEAN) / 130 Mood : TRBL \n\n∙ 예약 판매 기간 : 12월 24일 ~ 1월 7일 오후 12시\n∙ 배송 예정일: 2027년 3월 12일\n∙ 예약 구매: gimbabrecords.com\n\nDEAN의 첫 EP이자 [130 mood] 시리즈의 출발점. 한국 R&B의 새로운 가능성을 보여준 [130 Mood : TRBL]이 발매 10주년을 기념해 바이닐로 발매된다.\n\n1LP / 33 1/3 RPM / 블랙반 / 180g\ngatefold cover \nprinted Inner Sleeve\n\nTracklist\n[Side A]\n1. 어때 (outro)\n2. 풀어 (Pour Up) (Feat. ZICO)\n3. bonnie & clyde\n\n[Side B]\n4. what2do (Feat. Crush, Jeff Bernat)\n5. D (half moon) (Feat. 개코)\n6. i love it (Feat. Dok2)\n7. 21",
-          "new": true,
+          "new": false,
           "keywords": [
             "예약",
             "발매",
@@ -233,37 +253,6 @@
             "음반",
             "판매",
             "concert"
-          ]
-        },
-        {
-          "shortcode": "DhRgDyVvDcI",
-          "url": "https://www.instagram.com/p/DhRgDyVvDcI/",
-          "taken_at": "2026-12-23T11:04:35+09:00",
-          "type": "photo",
-          "pinned": true,
-          "caption": "<크리스마스, 연말연시 매장 문 여는 시간 변경>\n\n- 김밥레코즈 동교동 매장의 정기휴무일은 새해 첫날(1월 1일), 설날 당일, 그리고 추석 당일 총 3일입니다. 2027년 1월 1일 역시 매장 문을 열지 않습니다. \n\n- 크리스마스 이브와 크리스마스 당일, 그리고 한 해의 마지막 날인 12월 31일은 문 여는 시간 변동이 있습니다. 오후 6시 혹은 저녁 7시에 문을 닫으니 이 무렵 매장 방문하시는 분들은 변경된 시간을 꼭 확인해주시구요. (구글과 네이버에서도 매장 문 여는 시간 확인이 가능합니다.)\n\n- 12월 28일 월요일은 내부 사정으로 평소보다 문을 일찍 닫습니다. \n\n<12월 24일 / 26일 / 27일에 열리는 매장 이벤트>\n\n- 12월 26일~27일 양일 매장에서는 연말 맞이 특별 공연이 열립니다. 세 팀의 공연이 준비되어 있는데, 공연은 사전 예약 없이 무료 입장 / 관람이 가능하지만 공연 시간 중에는 상품 구매가 불가능합니다. 그리고 27일 일요일 수진의 공연은 매장 오픈 시간(2시)보다 1시간 빠른 오후 1시부터 진행됩니다. 한 해를 마무리하는 연말에 많은 것들을 차분히게 정리할 수 있게 해 줄 앰비언트 음악 공연을 위해 조금 일찍 매장 ",
-          "new": false,
-          "keywords": [
-            "예약",
-            "공연",
-            "오픈"
-          ]
-        },
-        {
-          "shortcode": "DhP64ILkqmQ",
-          "url": "https://www.instagram.com/p/DhP64ILkqmQ/",
-          "taken_at": "2026-12-22T20:13:47+09:00",
-          "type": "carousel",
-          "pinned": false,
-          "caption": "Aimyon의 메이저 데뷔 10주년을 맞이해 베스트 앨범도 나왔고, 그간 발매된 정규 앨범들을 바이닐 레코드로 발매해왔습니다. \n4장의 정규 앨범 레코드가 순차적으로 발매되었는데, 이 캠페인의 마지막을 장식할 예정이었던 다섯번째 앨범 Jealous of Cats의 발매가 제조상 문제로 인해 발매가 연기되었습니다. 8월에 나올 예정이었던 음반이 12월에 발매되었고, 그래서 의도하지는 않았겠지만 결과적으로 아이묭의 소속사는 1년을 꽉 채운 <메이저 데뷔 10주년> 캠페인을 한 셈이 되었네요. \n\nJealous Of Cats 2LP는 gimbabrecords.com에서 구매가 가능하고, 동교동 매장 판매는 23일부터 이뤄질 예정입니다. (만약 판매 가능한 수량이 모두 소진될 경우 동교동 매장 판매 시작일을 다시 공지하겠습니다.)\n\n이 레코드는 2024년에 발매되자마자 매진되었는데, 이번 리마스터링 재발매 버전 역시 (레이블 기준에서는) 발매와 동시에 매진되었습니다. 그래서 지금 도착해 있는 수량과 마지막주 혹은 1월초에 도착하는 여분 수량이 모두 판매된 후에는 재입고가 불가능한 음반입니다. 먼저 나온 4장과 마찬가지로 이 LP에는 10주년 기념 카드(부가 컨텐츠를",
-          "new": false,
-          "keywords": [
-            "발매",
-            "LP",
-            "바이닐",
-            "앨범",
-            "음반",
-            "판매"
           ]
         }
       ],
@@ -424,7 +413,7 @@
           "type": "carousel",
           "pinned": false,
           "caption": "2026.12.12\nRecord Lounge Market vol.32 recap\n\n-\n\n𝙍𝙀𝘾𝙊𝙍𝘿 𝙇𝙊𝙐𝙉𝙂𝙀 𝙈𝘼𝙍𝙆𝙀𝙏 𝙫𝙤𝙡.32\n\n📌장소 : 서울시 마포구 서강로 78 MPMG\n📌일시 : 2026.12.12 (SAT) 11AM - 6PM",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -474,7 +463,7 @@
           "type": "photo",
           "pinned": false,
           "caption": "𝙉𝙀𝙒 𝙑𝙄𝙉𝙔𝙇 PRE-SALE\n\n온라인 예약 판매 일정 : 12/16(수) 12:00 ~ 12/20(일) 23:59\n순차 배송 시작일 : 12/21일(월)\n\n12/21(월) 이후 각 판매처로 배송되니, 오프라인 매장을 이용할 계획이신 분들은 해당 매장의\n입고 현황을 먼저 확인하시기 바랍니다.\n\nAndr EP [SKIN] Vinyl\n\n판매가 : ￦52,000\n\n안녕하세요. 대만에서 활동하는 싱어송라이터이자 뮤지션 Andr입니다.\n인디 팝, 인디 록, 얼터너티브를 기반으로 음악을 만들고 있습니다. 2024년 데뷔 앨범 발매 이후 SXSW, 서머소닉(Summer Sonic), 클락엔플랩(Clockenflap) 등 다양한 페스티벌 무대에 오를 기회를 얻었습니다.\n\n올해 초 미니 앨범 [SKIN]을 발매했는데요, 드디어 이번 앨범의 첫 실물 음반인 바이닐을 선보이게 되어 정말 기쁩니다!\n\n[SKIN]은 다양한 사운드와 음향적 질감을 실험하며, 서로 모순되는 듯하면서도 긴밀하게 연결된 개념들을 담아낸 앨범입니다. 섹슈얼리티와 끌림의 유동성, 보호와 제약이 어떻게 공존하는 방식, 그리고 표면적인 가면이 때로는 우리 내면의 더 솔직한 모습을 드러내는 과정을 탐구했습니다",
-          "new": true,
+          "new": false,
           "keywords": [
             "예약",
             "발매",
@@ -852,22 +841,10 @@
           "type": "carousel",
           "pinned": false,
           "caption": "2026년 연말 결산 첫 장.\n\n오늘이다. 어디로 가고 싶으신가요. 이 한 문장 때문에 찍었다.\n\n병원 가는 길에 서점에 들렀다. 몇 번 언급했던 것 같은데 작가님 책을 자주 읽는다. 이 책은 넘길 때마다 공감이 돼서 그냥 덮어 버리게 된다. 나도 내년에는 내가 되지 않는 꿈을 꿀 거다 . . (이게 다음 장 내용이었다 ㅠ ㅎ)\n\n롱플레이어에서 보내주신 엘피 다발 💐\n\n김정민 트리오가 깜짝 앵콜로 전뽑통을 연주하는 바람에 눈물을 흘려버림 ㅠㅠ\n\n지극 정성 리드싯도 선물 받았다\n\n내가 올해 젤 고마운 사람들 열 손가락 중 세 손가락\n\n나의 힐링 쉼터 싱송스터디 결산날 <우리들의 작업실> 마무리 사진\n\n아야 여름과 춘천에서 나망밤으로 공연하고 나를 알아가기 워크숍도 했다 삶과 죽음 이전에 잘 사는 날에 대한 탐구\n\n필립 구구 원니 언플 엠티 날 여름 계곡은 언제나 좋은 기억이다\n\n승민 범희랑 부락페 도중 길바닥에서 식사한 날 언플 식구들 대거 이동 ..\n\n제임스 카메라 빌려서 찍은 나는 나로 시디 구성 ..\n\n채은이랑 톤 스튜디오 단공한 날 .. 채은이와의 셋도 더 자주 하고싶당\n\n슈바빙 사람들 라이브 클립 찍은 날 .. 원니 밴드로서 거의 첫 기억임\n\n민주랑 ",
-          "new": true,
+          "new": false,
           "keywords": [
             "공연",
             "엘피"
-          ]
-        },
-        {
-          "shortcode": "DhfXyNuu0YA",
-          "url": "https://www.instagram.com/reel/DhfXyNuu0YA/",
-          "taken_at": "2026-12-28T20:18:12+09:00",
-          "type": "video",
-          "pinned": false,
-          "caption": "📌 12/30 (수) 언플러그드 라운지 7:30pm \n계절 지나 돌아온 [ 스원 & 원니 ] 공연합니다.\n\n26년의 마지막을 스원니와 함께 해주세요☃️",
-          "new": true,
-          "keywords": [
-            "공연"
           ]
         },
         {
@@ -910,6 +887,19 @@
           "new": false,
           "keywords": [
             "공연"
+          ]
+        },
+        {
+          "shortcode": "DhC6kZcAbTj",
+          "url": "https://www.instagram.com/reel/DhC6kZcAbTj/",
+          "taken_at": "2026-12-17T19:00:06+09:00",
+          "type": "video",
+          "pinned": false,
+          "caption": "『💌 원니 에게서 도착한 편지』 \n\n🅞🅝🅔🅔\n원니 @oneeowns\n\n포크를 기반으로 삶의 다양한 얼굴을 노래하는 싱어송라이터 원니입니다.\n\n‘버텨온 마음들에 대해’\n\n사람과 사랑, 시간과 일상에서 발견한 이야기들을 통해 저의 정돈되지 못한 마음과 모순, 결핍을 마주하며 살아갑니다. 그럼에도 희망을 바라며 때로는 담백하게, 때로는 거침없이 노래하고자 합니다.\n\n이번 우주파에서는 어쿠스틱 미니멀 편성으로 노래합니다. 제주에서 반갑게 만나겠습니다.\n\n원니(onee)\n🗓️2027.01.16. 7PM\n\n🅓🅓🅓🅖! 🅛🅘🅥🅔 🅜🅤🅢🅘🅒 🅕🅔🅢🅣🅐\n✷ 대동단결! 라이브 뮤직 페스타 ✷ 𝘄𝗶𝘁𝗵 언플러그드&우주파\n@cafeunplugged\n@uzupa_theuniversewave\n\n📅𝟮𝟬𝟮𝟳.𝟬𝟭.𝟭𝟱 - 𝟬𝟭.𝟭𝟳 𝟯𝗗𝗔𝗬𝗦\n📍제주시 탑동로 81, 우주파\n\n🎟️티켓 판매 ㅣ 멜론티켓",
+          "new": true,
+          "keywords": [
+            "티켓",
+            "판매"
           ]
         }
       ],
@@ -1000,13 +990,23 @@
       "unverified": false,
       "posts": [
         {
+          "shortcode": "DhmolButRo9",
+          "url": "https://www.instagram.com/p/DhmolButRo9/",
+          "taken_at": "2026-12-31T15:59:35+09:00",
+          "type": "photo",
+          "pinned": false,
+          "caption": "생일을 축하해 주신 모든 분들께 감사해요! 🎂💗\n\n매년 한 해의 마지막 날이 생일이라, \n제 나이뿐만 아니라 지나온 일 년을 함께 돌아보게 됩니다.\n\n모두가 한 해를 마무리하는 날에 저는 또 한 번의 시작을 \n맞이한다는 것이 꽤나 근사하게 느껴져요.\n\n올해는 유독 새로운 일에 도전하고, 많은 사람을 만나고, \n제가 좋아하는 것들에 후회없이 마음을 쏟았던 해였습니다. \n모든 날이 순탄했던 것은 아니지만, \n돌아보니 웃으며 이야기할 수 있는 순간들이 참 많아서 뿌듯해요☺️\n\n올해도 참 많은 사랑을 받았습니다💓\n덕분에 행복했고, 덕분에 더 많은 것을 꿈꿀 수 있었어요. \n제가 받은 애정과 사랑만큼 여러분의 일상에도 기쁨을 전할 수 있는 그런 의미있는 사람이 되고 싶어요!\n\n오늘만큼은! 여러분도 지난 일 년을 살아낸 스스로를 \n마음껏 축하해 주었으면 좋겠습니다.\n이루지 못한 것들보다는 이루어낸 것들을, \n아쉬웠던 순간보다는 마음놓고 순간들을 더 많이 떠올리면서요.\n\n한 해의 마지막 날에 태어난 덕분에 이렇게 매년 감사와 \n축복을 나눌 수 있어 참 좋습니다🫶🏻\n\n우리 내년에도 행복하게 살아봐요! 같이! 함께요!\n사랑하고 아껴요✨",
+          "new": true,
+          "keywords": []
+        },
+        {
           "shortcode": "DhhnhDQk6pR",
           "url": "https://www.instagram.com/p/DhhnhDQk6pR/",
           "taken_at": "2026-12-29T17:10:56+09:00",
           "type": "carousel",
           "pinned": false,
           "caption": "락더웨딩 비하인드 컷+영상💗👰🏼‍♀️🤵🏻\n나…! 그 어느 때보다 행복해 보인다 전부 대추들 덕분이야\n팬들하고 춤추고 노는게 2026 소원이었던 나🙄\n한을 풀었다 키키 사랑해사랑해사랑해사랑해사랑해!",
-          "new": true,
+          "new": false,
           "keywords": []
         },
         {
@@ -1016,7 +1016,7 @@
           "type": "carousel",
           "pinned": true,
           "caption": "저의 첫 웨딩파티에 와준 모든 하객 여러분! 💍\n처음으로 직접 기획한 파티 공연이었는데, 함께해 주신 아티스트와 스태프, 관객 여러분 덕분에 성공적으로 마무리할 수 있었습니다.\n\n2026년의 마지막 토요일을 이렇게 뜨겁고 행복하게 \n채워주셔서 감사합니다.\n\n‘내년에도 할까…?’🙄❤️\n\n2026 ROCK THE WEDDING! I LOVE @dule_studio✨",
-          "new": true,
+          "new": false,
           "keywords": [
             "공연"
           ]
@@ -1060,19 +1060,6 @@
             "단독",
             "티켓",
             "LP"
-          ]
-        },
-        {
-          "shortcode": "DgwNMWOk5YN",
-          "url": "https://www.instagram.com/p/DgwNMWOk5YN/",
-          "taken_at": "2026-12-10T12:38:08+09:00",
-          "type": "carousel",
-          "pinned": true,
-          "caption": "SOLD OUT ❌ \n[영원 (01)] 바이닐과 『영원 조각집』 의 정식 온라인 판매가 시작되었습니다🩵\n\n음악으로 미처 전하지 못한 이야기들을 글로 담았습니다.\n같은 계절을 서로 다른 방식으로 풀어낸 두 작품이\n각자의 자리에서 또 다른 의미의 영원이 되기를 바랍니다.\n\n✶ 판매처 : 네이버 스마트스토어\n✶ 구매 링크는 프로필에서 확인하실 수 있습니다.",
-          "new": false,
-          "keywords": [
-            "바이닐",
-            "판매"
           ]
         }
       ],

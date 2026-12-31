@@ -1,14 +1,22 @@
 # 인스타 소식 모음
 
-- 수집 시각: 2026-12-30T06:42+09:00 (KST)
+- 수집 시각: 2027-01-01T06:41+09:00 (KST)
 - 상태: ok
-- 새 글 수: 14
+- 새 글 수: 5
 
 ## Ke08 ⚠ 핸들 확인 필요
 - 수집 실패: 핸들이 비어 있어 건너뜀
 
 ## MPMG (@mpmgmusic)
-- 2026-12-29 20:00 [carousel](https://www.instagram.com/p/Dhh66ETo7qW/) · 🆕 새 글 · 관련어: 판매
+- 2027-01-01 01:05 [video](https://www.instagram.com/reel/DhnnSznBrMh/) · 🆕 새 글
+  > HAPPY NEW YEAR!
+  > 2027년 첫 곡은 솔루션스의 ‘Sounds of the Universe’ 
+  > 
+  > 솔루션스의 음악과 함께
+  > 우주의 기운이 가득한 한 해가 되길 바랍니다. 🌠
+  > 
+  > #솔루션스 #THESOLUTIONS
+- 2026-12-29 20:00 [carousel](https://www.instagram.com/p/Dhh66ETo7qW/) · 관련어: 판매
   > 알파벳이 안 보이시나요...?
   > CDF2026-2027 MPMG MUSIC 부스로 오세요! 
   > 엠피엠지뮤직 아티스트의 음악을 처방해드립니다.🎵
@@ -29,7 +37,7 @@
   > *MD 구매 시, 카드 결제만 가능합니다. 
   > 
   > #MPMGMUSIC #COUNTDOWNFANTASY #카운트다운판타지20262027
-- 2026-12-29 19:00 [video](https://www.instagram.com/reel/Dhh0G6ZtRXP/) · 🆕 새 글 · 관련어: 예매, concert
+- 2026-12-29 19:00 [video](https://www.instagram.com/reel/Dhh0G6ZtRXP/) · 관련어: 예매, concert
   > 임지우 노래 중에 네 취향 하나쯤은 있을걸? 🎧
   > 
   > ☃️ 연말 분위기에 빠져들고 싶은 사람
@@ -53,7 +61,7 @@
   > 
   > #임지우 #imzoo
   > #YoureInvited
-- 2026-12-28 18:00 [carousel](https://www.instagram.com/p/DhfIZKfoytp/) · 🆕 새 글
+- 2026-12-28 18:00 [carousel](https://www.instagram.com/p/DhfIZKfoytp/)
   > 2026 MPMG MUSIC 어워즈 개최 🏆
   > 
   > 올 한 해도 다채로운 활동으로 각자의 매력을 보여준
@@ -96,17 +104,6 @@
   > Merry Christmas!🎄🎁 🎅
   > 
   > #THORNAPPLE #TOUCHED #THESOLUTIONS #imzoo
-- 2026-12-24 12:30 [carousel](https://www.instagram.com/p/DhUPgSQFE2V/) · 관련어: 콘서트
-  > 2027년 첫 콘서트
-  > 어디 가야 할지 고민된다면?
-  > 
-  > 1월부터 엠피엠지뮤직 아티스트 콘서트에 가야 하는 게 맞음.
-  > 아무튼 그럼👀🤝
-  > 
-  > 첫 주부터 마지막 주까지 
-  > 엠피엠지뮤직 아티스트들과 즐길 준비 되셨나요?
-  > 
-  > #imzoo #THORNAPPLE #SORAN #THESOLUTIONS #TOUCHED
 
 ## SOMI ⚠ 핸들 확인 필요
 - 수집 실패: 핸들이 비어 있어 건너뜀
@@ -121,21 +118,35 @@
 - 2026-12-12 21:48 [carousel](https://www.instagram.com/p/Dg2VxLSmgeq/) · 관련어: 공연
   > 대구❤️‍🔥❤️‍🔥❤️‍🔥🚊🚊!!!! 제임스 레코드에서의 첫 공연 하다 
   > 떼굴,,,,,
-- 2026-12-08 19:41 [video](https://www.instagram.com/reel/DgrzlP0T_D1/) · 🆕 새 글
+- 2026-12-08 19:41 [video](https://www.instagram.com/reel/DgrzlP0T_D1/)
   > Seoul Staion🚅 Live !!!! Busan rock festival 
   > 
   > Full ver. Link in bio
-- 2026-12-04 18:36 [video](https://www.instagram.com/reel/DghZBwVTC4k/) · 🆕 새 글
+- 2026-12-04 18:36 [video](https://www.instagram.com/reel/DghZBwVTC4k/)
   > LIVE ㅣ 하나에게 💌 2026 Busan international rock festival. 
   > 
   > Full ver. Link in bio
-- 2026-12-02 18:31 [carousel](https://www.instagram.com/p/DgcPR8WmqKZ/) · 🆕 새 글
+- 2026-12-02 18:31 [carousel](https://www.instagram.com/p/DgcPR8WmqKZ/)
   > 자랑 맞아요
 
 ## 김밥레코즈 (@gimbabrecords)
-- 2026-12-29 18:04 [video](https://www.instagram.com/reel/DhhtZKWPIfX/) · 🆕 새 글
+- 2026-12-31 13:36 [photo](https://www.instagram.com/p/DhmUwenvEPH/) · 🆕 새 글
+  > 예전에는 이런 제안이나 연락이 자주 왔는데 한동안 뜸했던 것 같네요. 모두들 주력 품목이 잘되는 2027년, 공급(실현) 가능한 희망사항들이 원스톱으로 이뤄지는 2027년이 되면 좋겠습니다. 
+  > 
+  > Andre 3000이 록큰롤 명예의 전당 헌액식에서 “Great things start in little rooms”라는 소감을 남기며 잠시 울먹인 적이 있는데, 몇 십분 전 같은 자리에 서서 소감을 남긴 잭 화이트의 “스마트폰 화면을 잠시 내려놓고 작은 방에 들어가 무언가에 집중해보라”(젊은 창작자들에게 건넨 조언)에 화답하는 얘기였습니다. 
+  > 
+  > 2026년에도 작은 곳에서 만들어진 훌륭한 음악이 많았고, 그 중에는 동교동의 작은 매장에서 사랑 받았던 음악도 있었습니다. 저희가 들었거나 발견한 2026년의 “great things” 들을 결산하는 시간을 곧 가질 예정인데, 특히 이 계정에서는 많이 알려지고 사랑받은 음악보다는 아마도 많은 분들이 미처 발견하지 못했을 가능성이 높은 음악들을 주로 다룰 예정입니다. 
+  > 
+  > 새해 복 많이 받으세요. 창작자 분들은 영감을 많이 얻는, 감상자 분들은 감동하는 순간이 많은 2027년이 되었으면 합니다. 그리고 “little rooms
+- 2026-12-31 12:14 [video](https://www.instagram.com/reel/DhmPFzzvIc9/) · 🆕 새 글 · 관련어: 앨범
+  > 🔔 Diggin’ Gimbab Records - 羊文学
+  > 
+  > 올해 마지막으로 김밥레코즈를 찾아 온 손님! 도쿄 출신의 밴드 히츠지분가쿠(=양문학) 입니다.두 멤버가 1970년대부터 2010년대까지의 여러 앨범들을 골라 이야기했습니다. 영상은 프로필 링크에서 확인하세요 🐑 
+  > 
+  > #羊文学 #hitsujibungaku #히츠지분가쿠 #양문학
+- 2026-12-29 18:04 [video](https://www.instagram.com/reel/DhhtZKWPIfX/)
   > 제 1회 “TRACK ID? (부제: 음잘알 토너먼트)” 행사 현장 ! 🎶
-- 2026-12-29 18:01 [photo](https://www.instagram.com/p/DhhtPI1vn76/) · 🆕 새 글 · 관련어: 예약, 발매, LP, 바이닐, 판매, pre-order
+- 2026-12-29 18:01 [photo](https://www.instagram.com/p/DhhtPI1vn76/) · 관련어: 예약, 발매, LP, 바이닐, 판매, pre-order
   > [Pre-order] 딘 (DEAN) / 130 Mood : TRBL 
   > 
   > ∙ 예약 판매 기간 : 12월 24일 ~ 1월 7일 오후 12시
@@ -194,25 +205,6 @@
   > **Grover Washington Jr. / Winelight 일본 프레싱 (OBI) NM-  15,000
   > 
   > Cecilio & Kapono / Night Music 미국 프레싱 / 레코드 상태 NM- 15,0
-- 2026-12-23 11:04 [photo](https://www.instagram.com/p/DhRgDyVvDcI/) · 관련어: 예약, 공연, 오픈 · 고정
-  > <크리스마스, 연말연시 매장 문 여는 시간 변경>
-  > 
-  > - 김밥레코즈 동교동 매장의 정기휴무일은 새해 첫날(1월 1일), 설날 당일, 그리고 추석 당일 총 3일입니다. 2027년 1월 1일 역시 매장 문을 열지 않습니다. 
-  > 
-  > - 크리스마스 이브와 크리스마스 당일, 그리고 한 해의 마지막 날인 12월 31일은 문 여는 시간 변동이 있습니다. 오후 6시 혹은 저녁 7시에 문을 닫으니 이 무렵 매장 방문하시는 분들은 변경된 시간을 꼭 확인해주시구요. (구글과 네이버에서도 매장 문 여는 시간 확인이 가능합니다.)
-  > 
-  > - 12월 28일 월요일은 내부 사정으로 평소보다 문을 일찍 닫습니다. 
-  > 
-  > <12월 24일 / 26일 / 27일에 열리는 매장 이벤트>
-  > 
-  > - 12월 26일~27일 양일 매장에서는 연말 맞이 특별 공연이 열립니다. 세 팀의 공연이 준비되어 있는데, 공연은 사전 예약 없이 무료 입장 / 관람이 가능하지만 공연 시간 중에는 상품 구매가 불가능합니다. 그리고 27일 일요일 수진의 공연은 매장 오픈 시간(2시)보다 1시간 빠른 오후 1시부터 진행됩니다. 한 해를 마무리하는 연말에 많은 것들을 차분히게 정리할 수 있게 해 줄 앰비언트 음악 공연을 위해 조금 일찍 매장
-- 2026-12-22 20:13 [carousel](https://www.instagram.com/p/DhP64ILkqmQ/) · 관련어: 발매, LP, 바이닐, 앨범, 음반, 판매
-  > Aimyon의 메이저 데뷔 10주년을 맞이해 베스트 앨범도 나왔고, 그간 발매된 정규 앨범들을 바이닐 레코드로 발매해왔습니다. 
-  > 4장의 정규 앨범 레코드가 순차적으로 발매되었는데, 이 캠페인의 마지막을 장식할 예정이었던 다섯번째 앨범 Jealous of Cats의 발매가 제조상 문제로 인해 발매가 연기되었습니다. 8월에 나올 예정이었던 음반이 12월에 발매되었고, 그래서 의도하지는 않았겠지만 결과적으로 아이묭의 소속사는 1년을 꽉 채운 <메이저 데뷔 10주년> 캠페인을 한 셈이 되었네요. 
-  > 
-  > Jealous Of Cats 2LP는 gimbabrecords.com에서 구매가 가능하고, 동교동 매장 판매는 23일부터 이뤄질 예정입니다. (만약 판매 가능한 수량이 모두 소진될 경우 동교동 매장 판매 시작일을 다시 공지하겠습니다.)
-  > 
-  > 이 레코드는 2024년에 발매되자마자 매진되었는데, 이번 리마스터링 재발매 버전 역시 (레이블 기준에서는) 발매와 동시에 매진되었습니다. 그래서 지금 도착해 있는 수량과 마지막주 혹은 1월초에 도착하는 여분 수량이 모두 판매된 후에는 재입고가 불가능한 음반입니다. 먼저 나온 4장과 마찬가지로 이 LP에는 10주년 기념 카드(부가 컨텐츠를
 
 ## 김수영 (@suyoung_official)
 - 2026-12-24 12:25 [carousel](https://www.instagram.com/p/DhUO6diEn0q/)
@@ -312,7 +304,7 @@
   > 감사합니다. 🦦
 
 ## 레코드라운지 (@record.lounge)
-- 2026-12-29 18:01 [carousel](https://www.instagram.com/p/DhhtU6VGj7h/) · 🆕 새 글
+- 2026-12-29 18:01 [carousel](https://www.instagram.com/p/DhhtU6VGj7h/)
   > 2026.12.12
   > Record Lounge Market vol.32 recap
   > 
@@ -363,7 +355,7 @@
   > 부득이한 조치에 팬분들의 많은 양해 부탁드립니다.
   > 
   > 감사합니다.
-- 2026-12-15 19:17 [photo](https://www.instagram.com/p/Dg9y4mTh-1e/) · 🆕 새 글 · 관련어: 예약, 발매, 바이닐, vinyl, 앨범, 음반, 페스티벌, 판매
+- 2026-12-15 19:17 [photo](https://www.instagram.com/p/Dg9y4mTh-1e/) · 관련어: 예약, 발매, 바이닐, vinyl, 앨범, 음반, 페스티벌, 판매
   > 𝙉𝙀𝙒 𝙑𝙄𝙉𝙔𝙇 PRE-SALE
   > 
   > 온라인 예약 판매 일정 : 12/16(수) 12:00 ~ 12/20(일) 23:59
@@ -743,7 +735,7 @@
   > #소프비
 
 ## 원니 (@oneeowns)
-- 2026-12-28 22:10 [carousel](https://www.instagram.com/p/DhflCH1H-m3/) · 🆕 새 글 · 관련어: 공연, 엘피
+- 2026-12-28 22:10 [carousel](https://www.instagram.com/p/DhflCH1H-m3/) · 관련어: 공연, 엘피
   > 2026년 연말 결산 첫 장.
   > 
   > 오늘이다. 어디로 가고 싶으신가요. 이 한 문장 때문에 찍었다.
@@ -773,11 +765,6 @@
   > 슈바빙 사람들 라이브 클립 찍은 날 .. 원니 밴드로서 거의 첫 기억임
   > 
   > 민주랑
-- 2026-12-28 20:18 [video](https://www.instagram.com/reel/DhfXyNuu0YA/) · 🆕 새 글 · 관련어: 공연
-  > 📌 12/30 (수) 언플러그드 라운지 7:30pm 
-  > 계절 지나 돌아온 [ 스원 & 원니 ] 공연합니다.
-  > 
-  > 26년의 마지막을 스원니와 함께 해주세요☃️
 - 2026-12-26 19:09 [video](https://www.instagram.com/reel/DhaGlDDuBGE/)
   > 오래보자 여러분
   > 어디로 가지 마요
@@ -834,6 +821,32 @@
   > @oneeowns x @ziphop.ce 
   > 
   > [ SIDE : B — Another Side of Music ]
+- 2026-12-17 19:00 [video](https://www.instagram.com/reel/DhC6kZcAbTj/) · 🆕 새 글 · 관련어: 티켓, 판매
+  > 『💌 원니 에게서 도착한 편지』 
+  > 
+  > 🅞🅝🅔🅔
+  > 원니 @oneeowns
+  > 
+  > 포크를 기반으로 삶의 다양한 얼굴을 노래하는 싱어송라이터 원니입니다.
+  > 
+  > ‘버텨온 마음들에 대해’
+  > 
+  > 사람과 사랑, 시간과 일상에서 발견한 이야기들을 통해 저의 정돈되지 못한 마음과 모순, 결핍을 마주하며 살아갑니다. 그럼에도 희망을 바라며 때로는 담백하게, 때로는 거침없이 노래하고자 합니다.
+  > 
+  > 이번 우주파에서는 어쿠스틱 미니멀 편성으로 노래합니다. 제주에서 반갑게 만나겠습니다.
+  > 
+  > 원니(onee)
+  > 🗓️2027.01.16. 7PM
+  > 
+  > 🅓🅓🅓🅖! 🅛🅘🅥🅔 🅜🅤🅢🅘🅒 🅕🅔🅢🅣🅐
+  > ✷ 대동단결! 라이브 뮤직 페스타 ✷ 𝘄𝗶𝘁𝗵 언플러그드&우주파
+  > @cafeunplugged
+  > @uzupa_theuniversewave
+  > 
+  > 📅𝟮𝟬𝟮𝟳.𝟬𝟭.𝟭𝟱 - 𝟬𝟭.𝟭𝟳 𝟯𝗗𝗔𝗬𝗦
+  > 📍제주시 탑동로 81, 우주파
+  > 
+  > 🎟️티켓 판매 ㅣ 멜론티켓
 
 ## 윤지영 (Whys Young) (@bye_xoxo_)
 - 2026-12-01 18:36 [carousel](https://www.instagram.com/p/DgZrE2lHQWp/)
@@ -950,12 +963,40 @@
   > ▶Ticket Price : KRW 88,000
 
 ## 이츠 (@iiiiits_)
-- 2026-12-29 17:10 [carousel](https://www.instagram.com/p/DhhnhDQk6pR/) · 🆕 새 글
+- 2026-12-31 15:59 [photo](https://www.instagram.com/p/DhmolButRo9/) · 🆕 새 글
+  > 생일을 축하해 주신 모든 분들께 감사해요! 🎂💗
+  > 
+  > 매년 한 해의 마지막 날이 생일이라, 
+  > 제 나이뿐만 아니라 지나온 일 년을 함께 돌아보게 됩니다.
+  > 
+  > 모두가 한 해를 마무리하는 날에 저는 또 한 번의 시작을 
+  > 맞이한다는 것이 꽤나 근사하게 느껴져요.
+  > 
+  > 올해는 유독 새로운 일에 도전하고, 많은 사람을 만나고, 
+  > 제가 좋아하는 것들에 후회없이 마음을 쏟았던 해였습니다. 
+  > 모든 날이 순탄했던 것은 아니지만, 
+  > 돌아보니 웃으며 이야기할 수 있는 순간들이 참 많아서 뿌듯해요☺️
+  > 
+  > 올해도 참 많은 사랑을 받았습니다💓
+  > 덕분에 행복했고, 덕분에 더 많은 것을 꿈꿀 수 있었어요. 
+  > 제가 받은 애정과 사랑만큼 여러분의 일상에도 기쁨을 전할 수 있는 그런 의미있는 사람이 되고 싶어요!
+  > 
+  > 오늘만큼은! 여러분도 지난 일 년을 살아낸 스스로를 
+  > 마음껏 축하해 주었으면 좋겠습니다.
+  > 이루지 못한 것들보다는 이루어낸 것들을, 
+  > 아쉬웠던 순간보다는 마음놓고 순간들을 더 많이 떠올리면서요.
+  > 
+  > 한 해의 마지막 날에 태어난 덕분에 이렇게 매년 감사와 
+  > 축복을 나눌 수 있어 참 좋습니다🫶🏻
+  > 
+  > 우리 내년에도 행복하게 살아봐요! 같이! 함께요!
+  > 사랑하고 아껴요✨
+- 2026-12-29 17:10 [carousel](https://www.instagram.com/p/DhhnhDQk6pR/)
   > 락더웨딩 비하인드 컷+영상💗👰🏼‍♀️🤵🏻
   > 나…! 그 어느 때보다 행복해 보인다 전부 대추들 덕분이야
   > 팬들하고 춤추고 노는게 2026 소원이었던 나🙄
   > 한을 풀었다 키키 사랑해사랑해사랑해사랑해사랑해!
-- 2026-12-28 17:35 [carousel](https://www.instagram.com/p/DhfFkrgkxVq/) · 🆕 새 글 · 관련어: 공연 · 고정
+- 2026-12-28 17:35 [carousel](https://www.instagram.com/p/DhfFkrgkxVq/) · 관련어: 공연 · 고정
   > 저의 첫 웨딩파티에 와준 모든 하객 여러분! 💍
   > 처음으로 직접 기획한 파티 공연이었는데, 함께해 주신 아티스트와 스태프, 관객 여러분 덕분에 성공적으로 마무리할 수 있었습니다.
   > 
@@ -1036,16 +1077,6 @@
   > ♥ 𝐃𝐑𝐄𝐒𝐒 𝐂𝐎𝐃𝐄
   > 결혼식 하객룩, 파티룩, 한껏 멋을 낸 차림도 좋아요. 
   > 물론 평소 가장 좋아하는 옷을 입고 오셔도 좋습니다. 드레스코드는
-- 2026-12-10 12:38 [carousel](https://www.instagram.com/p/DgwNMWOk5YN/) · 관련어: 바이닐, 판매 · 고정
-  > SOLD OUT ❌ 
-  > [영원 (01)] 바이닐과 『영원 조각집』 의 정식 온라인 판매가 시작되었습니다🩵
-  > 
-  > 음악으로 미처 전하지 못한 이야기들을 글로 담았습니다.
-  > 같은 계절을 서로 다른 방식으로 풀어낸 두 작품이
-  > 각자의 자리에서 또 다른 의미의 영원이 되기를 바랍니다.
-  > 
-  > ✶ 판매처 : 네이버 스마트스토어
-  > ✶ 구매 링크는 프로필에서 확인하실 수 있습니다.
 
 ## 임지우 (@unwldn)
 - 2026-12-07 22:10 [photo](https://www.instagram.com/p/DgpgN0lRz0d/) · 관련어: 예매, 콘서트, 단독, 티켓, 오픈, concert · 고정
